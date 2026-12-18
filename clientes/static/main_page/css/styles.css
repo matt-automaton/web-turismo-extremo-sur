@@ -1,0 +1,159 @@
+/* Cambiar la fuente */
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    background-color: #e8f5e9;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 100vh; 
+}
+
+/* Encabezado */
+.header-image img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.header-text h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.header-text p {
+    font-size: 1.75rem;
+}
+
+/* Barra de navegación */
+.navbar-nav .nav-link {
+    color: #1b5e20;
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #2e7d32;
+}
+
+/* Formulario de Postulación */
+.formulario-container {
+    background-color: #4caf50;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-group label {
+    color: #e8f5e9;
+}
+
+.form-group input {
+    border: 1px solid #e8f5e9;
+    padding: 10px;
+}
+
+/* Botón de Enviar */
+.btn-primary {
+    background-color: #1b5e20;
+    border-color: #1b5e20;
+}
+
+.btn-primary:hover {
+    background-color: #2e7d32;
+    border-color: #2e7d32;
+}
+
+/* Sección de Clima */
+.clima-card {
+    background-color: #ffffff;
+    border: 1px solid #c8e6c9;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.clima-card h5 {
+    margin-bottom: 10px;
+    color: #2e7d32;
+}
+
+.clima-card p {
+    margin-bottom: 5px;
+}
+
+.carousel-inner img {
+    width: 100%;
+    height: auto;
+}
+
+.carousel {
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+}
+
+.carousel-item {
+    height: 500px; 
+}
+
+.carousel-item img {
+    object-fit: cover;
+    height: 100%;
+}
+
+.carousel-caption {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.carousel-caption h5 {
+    font-size: 24px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra para el texto */
+}
+
+.carousel-caption p {
+    font-size: 18px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra para el texto */
+}
+
+/* Sección de Clima */
+.clima-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.clima-card {
+    background: linear-gradient(135deg, #b3e5fc, #e1f5fe);
+    border: 1px solid #c8e6c9;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    width: 200px;
+    text-align: center;
+}
+
+.clima-card:hover {
+    transform: scale(1.05);
+}
+
+.clima-card h5 {
+    margin-bottom: 10px;
+    color: #2e7d32;
+}
+
+.clima-card p {
+    margin-bottom: 5px;
+}
+
+

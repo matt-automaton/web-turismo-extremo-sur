@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar Sesión</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'main_page/css/styles-login.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h2>Iniciar Sesión</h2>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Iniciar Sesión</button>
+            <button onclick="location.href='{% url 'register' %}'">Registrarse</button>
+            <button onclick="location.href='{% url 'homepage' %}'">Regresar</button>
+        </form>
+    </div>
+</body>
+</html>

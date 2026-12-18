@@ -1,0 +1,40 @@
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    background-color: #e8f5e9;
+  }
+  
+p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #4d4d4d;
+  margin-bottom: 20px;
+  padding: 0 15px;
+  text-align: justify;
+}
+  
+  nav .nav-link {
+    color: #1b5e20;
+    transition: color 0.3s;
+  }
+  
+  nav .nav-link:hover {
+    color: #2e7d32;
+  }
+  .map-container {
+    text-align: center;
+  }
+  
+  h1, h2 {
+    color: #1b5e20;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #4d4d4d;
+    margin-bottom: 20px;
+    padding: 0 15px;
+    text-align: justify;
+  }

@@ -1,0 +1,18 @@
+<!-- cliente_eliminado.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cliente Registrado</title>
+    <script>
+        // Redirigir a otra página después de 5 segundos
+        setTimeout(function(){
+            window.location.href = "{% url 'homepage' %}";
+        }, 5000);
+    </script>
+</head>
+<body>
+    <h1>Cliente registrado</h1>
+    <p>Serás redirigido a la página principal en 5 segundos.</p>
+</body>
+</html>

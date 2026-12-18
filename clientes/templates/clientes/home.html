@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'main_page/css/styles.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h2>Bienvenido, {{ user.username }}</h2>
+        <div class="nav-buttons">
+            <button onclick="location.href='{% url 'registrar_cliente' %}'">Registrar Cliente</button>
+            <button onclick="location.href='{% url 'listar_clientes' %}'">Listar Clientes</button>
+            <button onclick="location.href='{% url 'registrar_caso' %}'">Registrar Caso</button>
+            <button onclick="location.href='{% url 'listar_casos' %}'">Listar Casos</button>
+            <button onclick="location.href='{% url 'homepage' %}'">Homepage</button>
+        </div>
+        <p><a href="{% url 'logout' %}">Cerrar Sesión</a></p>
+    </div>
+</body>
+</html>

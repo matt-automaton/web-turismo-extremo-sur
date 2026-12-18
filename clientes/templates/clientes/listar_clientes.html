@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Listado de Clientes</title>
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'main_page/css/styles.css' %}">
+</head>
+<body>
+    <h2>Listado de Clientes</h2>
+    <ul>
+        {% for cliente in clientes %}
+            <li>{{ cliente.nombre_completo }} - {{ cliente.RUT }} - {{ cliente.correo_electronico }} </li>
+            <a href="{% url 'editar_cliente' cliente.pk %}">Editar</a>
+            <a href="{% url 'borrar_cliente' cliente.pk %}">Eliminar</a>
+        {% endfor %}
+    </ul>
+    <button onclick="location.href='{% url 'home' %}'">Regresar</button>
+</body>
+</html>
