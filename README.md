@@ -1,5 +1,7 @@
 # Turismo Extremo Sur — Plataforma Web en Django
 
+![CI](https://github.com/matt-automaton/web-turismo-extremo-sur/actions/workflows/ci.yml/badge.svg)
+
 Aplicación web desarrollada en **Django** para la gestión de clientes potenciales, casos de atención y portales diferenciados por rol (`worker` / `customer`) para **Turismo Extremo Sur**.
 
 Originalmente desarrollado como proyecto académico de Ingeniería en Informática (Duoc UC) y refactorizado con buenas prácticas de seguridad, configuración por variables de entorno, pruebas automatizadas, contenedorización con Docker + PostgreSQL e integración continua (CI).
